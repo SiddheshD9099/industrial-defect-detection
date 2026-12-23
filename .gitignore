@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/yolo/
+runs/
+outputs/samples/*.jpg
+outputs/reports/*.db
+*.pt

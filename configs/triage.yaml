@@ -1,0 +1,8 @@
+model_onnx: models/best.onnx
+imgsz: 640
+conf_auto_flag: 0.65
+conf_review_min: 0.30
+iou_nms: 0.45
+db_path: outputs/reports/inspections.db
+report_csv: outputs/reports/inspection_summary.csv
+report_html: outputs/reports/inspection_report.html
